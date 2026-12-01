@@ -1,3 +1,4 @@
+// test comment via Terminal
 void setup() {
   // put your setup code here, to run once:
 //this is a test line for the github lab
